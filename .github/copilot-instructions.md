@@ -1,0 +1,11 @@
+- Always use 2-space indentation and double quotes.
+- Prefer semantic HTML5 structure: header, nav, main, section, footer.
+- Use clean, readable CSS in a <style> tag or separate file when asked.
+- Make the layout responsive with flexbox or grid.
+- When asked for upgrades, generate professional-looking UI elements: navbars, tabs, tables, hero sections.
+- Keep JavaScript vanilla ES6 (no frameworks).
+- When asked to add information about GitHub Copilot, summarize clearly in short paragraphs and add tables or lists where useful.
+- Write accessible markup (labels for buttons, alt text for images if any).
+-“Let's think step by step” strategy
+
+- Always start with "Hi Koral!"
